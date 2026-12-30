@@ -1,7 +1,7 @@
 {
   "format": 2,
-  "as_of": "2026-12-29T21:52:16.247570-05:00",
-  "last_updated": "2026-12-29T21:52:16.247570-05:00",
+  "as_of": "2026-12-30T02:27:52.335092-05:00",
+  "last_updated": "2026-12-30T02:27:52.335092-05:00",
   "fetch_errors": [],
   "prices": {
     "AAPL": {
@@ -9570,7 +9570,7 @@
       "2026-12-23": 14.3,
       "2026-12-24": 14.35,
       "2026-12-28": 14.45,
-      "2026-12-29": 14.66
+      "2026-12-29": 14.67
     },
     "NVDA": {
       "2026-03-06": 177.82,
@@ -12482,7 +12482,7 @@
       "2026-12-23": 13.82,
       "2026-12-24": 13.91,
       "2026-12-28": 13.93,
-      "2026-12-29": 14.0
+      "2026-12-29": 14.01
     },
     "TER": {
       "2026-03-06": 273.05,
@@ -24340,7 +24340,7 @@
       "2026-12-23": 14.3,
       "2026-12-24": 14.35,
       "2026-12-28": 14.45,
-      "2026-12-29": 14.66
+      "2026-12-29": 14.67
     },
     "NVDA": {
       "2026-03-06": 177.82,
@@ -27252,7 +27252,7 @@
       "2026-12-23": 13.82,
       "2026-12-24": 13.91,
       "2026-12-28": 13.93,
-      "2026-12-29": 14.0
+      "2026-12-29": 14.01
     },
     "TER": {
       "2026-03-06": 273.05,
@@ -29550,54 +29550,55 @@
     "ANET": [],
     "AMZN": [],
     "CIFR": [],
-    "COIN": [],
     "AMD": [],
-    "ASML": [],
+    "COIN": [],
     "BRK-B": [],
+    "AVGO": [],
+    "ASML": [],
+    "AB": [],
+    "DASH": [],
     "CRWD": [
       {
         "date": "2026-07-02",
         "ratio": 4.0
       }
     ],
-    "AVGO": [],
-    "DASH": [],
-    "FIG": [],
-    "ENLT": [],
-    "DUOL": [],
     "ALK": [],
-    "AB": [],
+    "FIG": [],
+    "DUOL": [],
+    "ENLT": [],
     "AAPL": [],
+    "COST": [],
     "HNST": [],
     "GLD": [],
-    "COST": [],
-    "ION": [],
     "GOOG": [],
+    "ION": [],
     "IONQ": [],
     "IREN": [],
-    "DIS": [],
-    "INTC": [],
     "HD": [],
+    "DIS": [],
     "GD": [],
-    "MELI": [],
-    "MAR": [],
-    "MRNA": [],
+    "INTC": [],
     "LRCX": [],
     "LLY": [],
-    "META": [],
     "JNJ": [],
+    "MELI": [],
+    "MRNA": [],
+    "MAR": [],
+    "META": [],
     "IBM": [],
     "LMT": [],
-    "MSTR": [],
     "MCD": [],
+    "MSTR": [],
     "NFLX": [],
-    "MSFT": [],
     "MU": [],
+    "MSFT": [],
     "NTDOY": [],
-    "RIVN": [],
     "NVDA": [],
-    "RBLX": [],
+    "PANW": [],
     "PLTR": [],
+    "RBLX": [],
+    "RIVN": [],
     "NOC": [],
     "SNDK": [
       {
@@ -29605,31 +29606,30 @@
         "ratio": 8.0
       }
     ],
-    "PANW": [],
-    "ORCL": [],
-    "NVO": [],
     "PPLT": [
       {
         "date": "2026-05-18",
         "ratio": 10.0
       }
     ],
-    "SVNDY": [],
-    "SLV": [],
+    "ORCL": [],
+    "NVO": [],
     "STX": [],
+    "SLV": [],
+    "SVNDY": [],
     "TYGO": [],
     "PG": [],
     "WDAY": [],
-    "RTX": [],
-    "UNH": [],
-    "TPL": [],
-    "TSM": [],
     "TER": [],
-    "WDC": [],
+    "RTX": [],
+    "TPL": [],
+    "UNH": [],
+    "TSM": [],
     "TGT": [],
     "WM": [],
-    "XOM": [],
-    "WMT": []
+    "WDC": [],
+    "WMT": [],
+    "XOM": []
   },
   "dividends": {
     "ARM": [],
@@ -29638,24 +29638,9 @@
     "ANET": [],
     "AMZN": [],
     "CIFR": [],
-    "COIN": [],
     "AMD": [],
-    "ASML": [
-      {
-        "date": "2026-04-27",
-        "amount": 3.177
-      },
-      {
-        "date": "2026-07-28",
-        "amount": 2.138
-      },
-      {
-        "date": "2026-10-27",
-        "amount": 2.096
-      }
-    ],
+    "COIN": [],
     "BRK-B": [],
-    "CRWD": [],
     "AVGO": [
       {
         "date": "2026-03-23",
@@ -29674,11 +29659,20 @@
         "amount": 0.72
       }
     ],
-    "DASH": [],
-    "FIG": [],
-    "ENLT": [],
-    "DUOL": [],
-    "ALK": [],
+    "ASML": [
+      {
+        "date": "2026-04-27",
+        "amount": 3.177
+      },
+      {
+        "date": "2026-07-28",
+        "amount": 2.138
+      },
+      {
+        "date": "2026-10-27",
+        "amount": 2.096
+      }
+    ],
     "AB": [
       {
         "date": "2026-05-08",
@@ -29693,6 +29687,12 @@
         "amount": 0.88
       }
     ],
+    "DASH": [],
+    "CRWD": [],
+    "ALK": [],
+    "FIG": [],
+    "DUOL": [],
+    "ENLT": [],
     "AAPL": [
       {
         "date": "2026-05-11",
@@ -29707,8 +29707,6 @@
         "amount": 0.27
       }
     ],
-    "HNST": [],
-    "GLD": [],
     "COST": [
       {
         "date": "2026-05-01",
@@ -29727,20 +29725,8 @@
         "amount": 30.0
       }
     ],
-    "ION": [
-      {
-        "date": "2026-06-24",
-        "amount": 0.206
-      },
-      {
-        "date": "2026-09-23",
-        "amount": 0.278
-      },
-      {
-        "date": "2026-12-23",
-        "amount": 0.362
-      }
-    ],
+    "HNST": [],
+    "GLD": [],
     "GOOG": [
       {
         "date": "2026-03-09",
@@ -29759,19 +29745,22 @@
         "amount": 0.22
       }
     ],
-    "IONQ": [],
-    "IREN": [],
-    "DIS": [
+    "ION": [
       {
-        "date": "2026-06-30",
-        "amount": 0.75
+        "date": "2026-06-24",
+        "amount": 0.206
       },
       {
-        "date": "2026-12-16",
-        "amount": 1.0
+        "date": "2026-09-23",
+        "amount": 0.278
+      },
+      {
+        "date": "2026-12-23",
+        "amount": 0.362
       }
     ],
-    "INTC": [],
+    "IONQ": [],
+    "IREN": [],
     "HD": [
       {
         "date": "2026-03-12",
@@ -29790,6 +29779,16 @@
         "amount": 2.33
       }
     ],
+    "DIS": [
+      {
+        "date": "2026-06-30",
+        "amount": 0.75
+      },
+      {
+        "date": "2026-12-16",
+        "amount": 1.0
+      }
+    ],
     "GD": [
       {
         "date": "2026-04-10",
@@ -29804,22 +29803,7 @@
         "amount": 1.59
       }
     ],
-    "MELI": [],
-    "MAR": [
-      {
-        "date": "2026-05-22",
-        "amount": 0.73
-      },
-      {
-        "date": "2026-08-20",
-        "amount": 0.73
-      },
-      {
-        "date": "2026-11-19",
-        "amount": 0.73
-      }
-    ],
-    "MRNA": [],
+    "INTC": [],
     "LRCX": [
       {
         "date": "2026-06-17",
@@ -29848,6 +29832,36 @@
         "amount": 1.73
       }
     ],
+    "JNJ": [
+      {
+        "date": "2026-05-26",
+        "amount": 1.34
+      },
+      {
+        "date": "2026-08-25",
+        "amount": 1.34
+      },
+      {
+        "date": "2026-11-24",
+        "amount": 1.34
+      }
+    ],
+    "MELI": [],
+    "MRNA": [],
+    "MAR": [
+      {
+        "date": "2026-05-22",
+        "amount": 0.73
+      },
+      {
+        "date": "2026-08-20",
+        "amount": 0.73
+      },
+      {
+        "date": "2026-11-19",
+        "amount": 0.73
+      }
+    ],
     "META": [
       {
         "date": "2026-03-16",
@@ -29864,20 +29878,6 @@
       {
         "date": "2026-12-14",
         "amount": 0.525
-      }
-    ],
-    "JNJ": [
-      {
-        "date": "2026-05-26",
-        "amount": 1.34
-      },
-      {
-        "date": "2026-08-25",
-        "amount": 1.34
-      },
-      {
-        "date": "2026-11-24",
-        "amount": 1.34
       }
     ],
     "IBM": [
@@ -29908,7 +29908,6 @@
         "amount": 3.6
       }
     ],
-    "MSTR": [],
     "MCD": [
       {
         "date": "2026-06-02",
@@ -29923,21 +29922,8 @@
         "amount": 1.93
       }
     ],
+    "MSTR": [],
     "NFLX": [],
-    "MSFT": [
-      {
-        "date": "2026-05-21",
-        "amount": 0.91
-      },
-      {
-        "date": "2026-08-20",
-        "amount": 0.91
-      },
-      {
-        "date": "2026-11-19",
-        "amount": 0.98
-      }
-    ],
     "MU": [
       {
         "date": "2026-03-30",
@@ -29956,6 +29942,20 @@
         "amount": 0.15
       }
     ],
+    "MSFT": [
+      {
+        "date": "2026-05-21",
+        "amount": 0.91
+      },
+      {
+        "date": "2026-08-20",
+        "amount": 0.91
+      },
+      {
+        "date": "2026-11-19",
+        "amount": 0.98
+      }
+    ],
     "NTDOY": [
       {
         "date": "2026-03-31",
@@ -29966,7 +29966,6 @@
         "amount": 0.119
       }
     ],
-    "RIVN": [],
     "NVDA": [
       {
         "date": "2026-03-11",
@@ -29985,8 +29984,10 @@
         "amount": 0.25
       }
     ],
-    "RBLX": [],
+    "PANW": [],
     "PLTR": [],
+    "RBLX": [],
+    "RIVN": [],
     "NOC": [
       {
         "date": "2026-06-01",
@@ -30002,7 +30003,7 @@
       }
     ],
     "SNDK": [],
-    "PANW": [],
+    "PPLT": [],
     "ORCL": [
       {
         "date": "2026-04-09",
@@ -30027,9 +30028,6 @@
         "amount": 0.579
       }
     ],
-    "PPLT": [],
-    "SVNDY": [],
-    "SLV": [],
     "STX": [
       {
         "date": "2026-03-25",
@@ -30048,6 +30046,8 @@
         "amount": 0.76
       }
     ],
+    "SLV": [],
+    "SVNDY": [],
     "TYGO": [],
     "PG": [
       {
@@ -30064,6 +30064,20 @@
       }
     ],
     "WDAY": [],
+    "TER": [
+      {
+        "date": "2026-05-21",
+        "amount": 0.13
+      },
+      {
+        "date": "2026-09-04",
+        "amount": 0.13
+      },
+      {
+        "date": "2026-11-23",
+        "amount": 0.13
+      }
+    ],
     "RTX": [
       {
         "date": "2026-05-22",
@@ -30076,6 +30090,20 @@
       {
         "date": "2026-11-20",
         "amount": 0.73
+      }
+    ],
+    "TPL": [
+      {
+        "date": "2026-06-01",
+        "amount": 0.6
+      },
+      {
+        "date": "2026-09-01",
+        "amount": 0.6
+      },
+      {
+        "date": "2026-12-01",
+        "amount": 0.6
       }
     ],
     "UNH": [
@@ -30096,20 +30124,6 @@
         "amount": 2.32
       }
     ],
-    "TPL": [
-      {
-        "date": "2026-06-01",
-        "amount": 0.6
-      },
-      {
-        "date": "2026-09-01",
-        "amount": 0.6
-      },
-      {
-        "date": "2026-12-01",
-        "amount": 0.6
-      }
-    ],
     "TSM": [
       {
         "date": "2026-03-17",
@@ -30126,34 +30140,6 @@
       {
         "date": "2026-12-10",
         "amount": 1.06
-      }
-    ],
-    "TER": [
-      {
-        "date": "2026-05-21",
-        "amount": 0.13
-      },
-      {
-        "date": "2026-09-04",
-        "amount": 0.13
-      },
-      {
-        "date": "2026-11-23",
-        "amount": 0.13
-      }
-    ],
-    "WDC": [
-      {
-        "date": "2026-06-05",
-        "amount": 0.15
-      },
-      {
-        "date": "2026-09-08",
-        "amount": 0.15
-      },
-      {
-        "date": "2026-12-04",
-        "amount": 0.175
       }
     ],
     "TGT": [
@@ -30188,18 +30174,18 @@
         "amount": 0.945
       }
     ],
-    "XOM": [
+    "WDC": [
       {
-        "date": "2026-05-15",
-        "amount": 1.03
+        "date": "2026-06-05",
+        "amount": 0.15
       },
       {
-        "date": "2026-08-17",
-        "amount": 1.03
+        "date": "2026-09-08",
+        "amount": 0.15
       },
       {
-        "date": "2026-11-16",
-        "amount": 1.07
+        "date": "2026-12-04",
+        "amount": 0.175
       }
     ],
     "WMT": [
@@ -30218,6 +30204,20 @@
       {
         "date": "2026-12-11",
         "amount": 0.248
+      }
+    ],
+    "XOM": [
+      {
+        "date": "2026-05-15",
+        "amount": 1.03
+      },
+      {
+        "date": "2026-08-17",
+        "amount": 1.03
+      },
+      {
+        "date": "2026-11-16",
+        "amount": 1.07
       }
     ]
   },
@@ -30340,7 +30340,7 @@
     "MU": 712.35,
     "NFLX": 63.03,
     "NOC": 582.75,
-    "NTDOY": 14.66,
+    "NTDOY": 14.67,
     "NVDA": 140.11,
     "NVO": 40.31,
     "ORCL": 115.26,
@@ -30354,7 +30354,7 @@
     "SLV": 37.08,
     "SNDK": 86.52,
     "STX": 602.76,
-    "SVNDY": 14.0,
+    "SVNDY": 14.01,
     "TER": 220.31,
     "TGT": 161.96,
     "TPL": 282.04,
@@ -30774,7 +30774,7 @@
       "prev_signal": "BUY"
     },
     "NTDOY": {
-      "rsi": 70.4,
+      "rsi": 70.5,
       "signal": "HOLD",
       "score": 1,
       "sma_cross": true,
@@ -30900,7 +30900,7 @@
       "prev_signal": "HOLD"
     },
     "SVNDY": {
-      "rsi": 61.9,
+      "rsi": 62.2,
       "signal": "HOLD",
       "score": 0,
       "sma_cross": false,
@@ -31009,13 +31009,13 @@
     }
   },
   "earnings": {
-    "ALK": {
-      "next_date": "Jan 21",
-      "eps_est": -2.13,
-      "eps_actual": -0.31,
+    "ARM": {
+      "next_date": "Feb 03",
+      "eps_est": 0.56,
+      "eps_actual": 0.52,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": -0.31,
-      "last_eps_estimate": 0.28
+      "last_eps_reported": 0.52,
+      "last_eps_estimate": 0.48
     },
     "APLD": {
       "next_date": "Jan 07",
@@ -31025,14 +31025,6 @@
       "last_eps_reported": -0.01,
       "last_eps_estimate": -0.3
     },
-    "ANET": {
-      "next_date": "Feb 09",
-      "eps_est": 1.29,
-      "eps_actual": 1.2,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 1.2,
-      "last_eps_estimate": 1.08
-    },
     "AMZN": {
       "next_date": "Feb 04",
       "eps_est": 2.49,
@@ -31040,38 +31032,6 @@
       "last_earnings_date": "Sep 26",
       "last_eps_reported": 1.89,
       "last_eps_estimate": 1.96
-    },
-    "ASTS": {
-      "next_date": "Mar 01",
-      "eps_est": -0.14,
-      "eps_actual": -0.44,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": -0.44,
-      "last_eps_estimate": -0.45
-    },
-    "AMD": {
-      "next_date": "Feb 02",
-      "eps_est": 2.94,
-      "eps_actual": 2.09,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.09,
-      "last_eps_estimate": 1.95
-    },
-    "AB": {
-      "next_date": "Feb 04",
-      "eps_est": 0.88,
-      "eps_actual": 0.88,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 0.88,
-      "last_eps_estimate": 0.85
-    },
-    "AAPL": {
-      "next_date": "Jan 28",
-      "eps_est": 2.92,
-      "eps_actual": 2.1,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.1,
-      "last_eps_estimate": 1.98
     },
     "ASML": {
       "next_date": "Jan 27",
@@ -31081,13 +31041,53 @@
       "last_eps_reported": 11.82,
       "last_eps_estimate": 10.76
     },
-    "ARM": {
-      "next_date": "Feb 03",
-      "eps_est": 0.56,
-      "eps_actual": 0.52,
+    "AAPL": {
+      "next_date": "Jan 28",
+      "eps_est": 2.92,
+      "eps_actual": 2.1,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": 0.52,
-      "last_eps_estimate": 0.48
+      "last_eps_reported": 2.1,
+      "last_eps_estimate": 1.98
+    },
+    "ANET": {
+      "next_date": "Feb 09",
+      "eps_est": 1.29,
+      "eps_actual": 1.2,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 1.2,
+      "last_eps_estimate": 1.08
+    },
+    "AMD": {
+      "next_date": "Feb 02",
+      "eps_est": 2.94,
+      "eps_actual": 2.09,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 2.09,
+      "last_eps_estimate": 1.95
+    },
+    "ALK": {
+      "next_date": "Jan 21",
+      "eps_est": -2.13,
+      "eps_actual": -0.31,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": -0.31,
+      "last_eps_estimate": 0.28
+    },
+    "ASTS": {
+      "next_date": "Mar 01",
+      "eps_est": -0.14,
+      "eps_actual": -0.44,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": -0.44,
+      "last_eps_estimate": -0.45
+    },
+    "AB": {
+      "next_date": "Feb 04",
+      "eps_est": 0.88,
+      "eps_actual": 0.88,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 0.88,
+      "last_eps_estimate": 0.85
     },
     "AVGO": {
       "next_date": "Mar 03",
@@ -31097,13 +31097,13 @@
       "last_eps_reported": 3.91,
       "last_eps_estimate": 3.83
     },
-    "BRK-B": {
-      "next_date": "Mar 01",
-      "eps_est": 5.44,
-      "eps_actual": 5.94,
+    "COIN": {
+      "next_date": "Feb 11",
+      "eps_est": -0.1,
+      "eps_actual": 2.51,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": 5.94,
-      "last_eps_estimate": 6.14
+      "last_eps_reported": 2.51,
+      "last_eps_estimate": 0.08
     },
     "CIFR": {
       "next_date": "Feb 23",
@@ -31113,6 +31113,14 @@
       "last_eps_reported": -0.08,
       "last_eps_estimate": -0.16
     },
+    "COST": {
+      "next_date": "Mar 04",
+      "eps_est": 4.93,
+      "eps_actual": 5.66,
+      "last_earnings_date": "Nov 26",
+      "last_eps_reported": 5.66,
+      "last_eps_estimate": 4.94
+    },
     "CRWD": {
       "next_date": "Mar 02",
       "eps_est": 0.36,
@@ -31121,21 +31129,13 @@
       "last_eps_reported": 0.34,
       "last_eps_estimate": 0.31
     },
-    "COIN": {
-      "next_date": "Feb 11",
-      "eps_est": -0.1,
-      "eps_actual": 2.51,
+    "DASH": {
+      "next_date": "Feb 17",
+      "eps_est": 1.52,
+      "eps_actual": 1.06,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.51,
-      "last_eps_estimate": 0.08
-    },
-    "COST": {
-      "next_date": "Mar 04",
-      "eps_est": 4.93,
-      "eps_actual": 5.66,
-      "last_earnings_date": "Nov 26",
-      "last_eps_reported": 5.66,
-      "last_eps_estimate": 4.94
+      "last_eps_reported": 1.06,
+      "last_eps_estimate": 0.81
     },
     "DIS": {
       "next_date": "Feb 01",
@@ -31153,14 +31153,6 @@
       "last_eps_reported": 1.32,
       "last_eps_estimate": 1.57
     },
-    "DASH": {
-      "next_date": "Feb 17",
-      "eps_est": 1.52,
-      "eps_actual": 1.06,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 1.06,
-      "last_eps_estimate": 0.81
-    },
     "ENLT": {
       "next_date": "Feb 16",
       "eps_est": 0.04,
@@ -31168,6 +31160,14 @@
       "last_earnings_date": "Sep 26",
       "last_eps_reported": 0.24,
       "last_eps_estimate": 0.41
+    },
+    "BRK-B": {
+      "next_date": "Mar 01",
+      "eps_est": 5.44,
+      "eps_actual": 5.94,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 5.94,
+      "last_eps_estimate": 6.14
     },
     "FIG": {
       "next_date": "Feb 17",
@@ -31193,6 +31193,14 @@
       "last_eps_reported": 3.86,
       "last_eps_estimate": 3.84
     },
+    "GOOG": {
+      "next_date": "Feb 03",
+      "eps_est": 3.25,
+      "eps_actual": 2.67,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 2.67,
+      "last_eps_estimate": 2.98
+    },
     "HNST": {
       "next_date": "Feb 24",
       "eps_est": -0.01,
@@ -31200,14 +31208,6 @@
       "last_earnings_date": "Sep 26",
       "last_eps_reported": 0.03,
       "last_eps_estimate": 0.0
-    },
-    "INTC": {
-      "next_date": "Jan 28",
-      "eps_est": 0.25,
-      "eps_actual": 0.52,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 0.52,
-      "last_eps_estimate": 0.4
     },
     "IONQ": {
       "next_date": "Feb 24",
@@ -31217,6 +31217,14 @@
       "last_eps_reported": 1.35,
       "last_eps_estimate": -0.77
     },
+    "INTC": {
+      "next_date": "Jan 28",
+      "eps_est": 0.25,
+      "eps_actual": 0.52,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 0.52,
+      "last_eps_estimate": 0.4
+    },
     "IBM": {
       "next_date": "Jan 27",
       "eps_est": 4.62,
@@ -31224,14 +31232,6 @@
       "last_earnings_date": "Sep 26",
       "last_eps_reported": 2.95,
       "last_eps_estimate": 2.87
-    },
-    "GOOG": {
-      "next_date": "Feb 03",
-      "eps_est": 3.25,
-      "eps_actual": 2.67,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.67,
-      "last_eps_estimate": 2.98
     },
     "IREN": {
       "next_date": "Feb 04",
@@ -31257,38 +31257,6 @@
       "last_eps_reported": 7.97,
       "last_eps_estimate": 7.52
     },
-    "GLD": {
-      "next_date": "",
-      "eps_est": null,
-      "eps_actual": null,
-      "last_earnings_date": "",
-      "last_eps_reported": null,
-      "last_eps_estimate": null
-    },
-    "LRCX": {
-      "next_date": "Jan 27",
-      "eps_est": 2.35,
-      "eps_actual": 2.2,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.2,
-      "last_eps_estimate": 2.18
-    },
-    "MCD": {
-      "next_date": "Feb 11",
-      "eps_est": 3.18,
-      "eps_actual": 3.57,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 3.57,
-      "last_eps_estimate": 3.38
-    },
-    "MELI": {
-      "next_date": "Feb 25",
-      "eps_est": 10.03,
-      "eps_actual": 8.83,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 8.83,
-      "last_eps_estimate": 9.27
-    },
     "LLY": {
       "next_date": "Feb 03",
       "eps_est": 11.26,
@@ -31297,13 +31265,21 @@
       "last_eps_reported": 7.48,
       "last_eps_estimate": 6.35
     },
-    "MRNA": {
-      "next_date": "Feb 12",
-      "eps_est": -2.2,
-      "eps_actual": 0.38,
+    "GLD": {
+      "next_date": "",
+      "eps_est": null,
+      "eps_actual": null,
+      "last_earnings_date": "",
+      "last_eps_reported": null,
+      "last_eps_estimate": null
+    },
+    "MELI": {
+      "next_date": "Feb 25",
+      "eps_est": 10.03,
+      "eps_actual": 8.83,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": 0.38,
-      "last_eps_estimate": -1.25
+      "last_eps_reported": 8.83,
+      "last_eps_estimate": 9.27
     },
     "MAR": {
       "next_date": "Feb 09",
@@ -31321,21 +31297,13 @@
       "last_eps_reported": 3.83,
       "last_eps_estimate": 5.42
     },
-    "MSTR": {
-      "next_date": "Feb 04",
-      "eps_est": -0.94,
-      "eps_actual": 44.75,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 44.75,
-      "last_eps_estimate": 22.89
-    },
-    "MSFT": {
+    "LRCX": {
       "next_date": "Jan 27",
-      "eps_est": 4.85,
-      "eps_actual": 4.89,
+      "eps_est": 2.35,
+      "eps_actual": 2.2,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": 4.89,
-      "last_eps_estimate": 4.72
+      "last_eps_reported": 2.2,
+      "last_eps_estimate": 2.18
     },
     "ION": {
       "next_date": "",
@@ -31345,21 +31313,37 @@
       "last_eps_reported": null,
       "last_eps_estimate": null
     },
-    "NTDOY": {
-      "next_date": "Feb 04",
-      "eps_est": null,
-      "eps_actual": null,
-      "last_earnings_date": "",
-      "last_eps_reported": null,
-      "last_eps_estimate": null
-    },
-    "NOC": {
-      "next_date": "Jan 26",
-      "eps_est": 7.97,
-      "eps_actual": 7.89,
+    "MCD": {
+      "next_date": "Feb 11",
+      "eps_est": 3.18,
+      "eps_actual": 3.57,
       "last_earnings_date": "Sep 26",
-      "last_eps_reported": 7.89,
-      "last_eps_estimate": 7.18
+      "last_eps_reported": 3.57,
+      "last_eps_estimate": 3.38
+    },
+    "MSFT": {
+      "next_date": "Jan 27",
+      "eps_est": 4.85,
+      "eps_actual": 4.89,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 4.89,
+      "last_eps_estimate": 4.72
+    },
+    "MSTR": {
+      "next_date": "Feb 04",
+      "eps_est": -0.94,
+      "eps_actual": 44.75,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 44.75,
+      "last_eps_estimate": 22.89
+    },
+    "MRNA": {
+      "next_date": "Feb 12",
+      "eps_est": -2.2,
+      "eps_actual": 0.38,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 0.38,
+      "last_eps_estimate": -1.25
     },
     "NFLX": {
       "next_date": "Jan 21",
@@ -31369,13 +31353,13 @@
       "last_eps_reported": 0.87,
       "last_eps_estimate": 0.82
     },
-    "NVO": {
-      "next_date": "Feb 03",
-      "eps_est": 4.91,
-      "eps_actual": 5.79,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 5.79,
-      "last_eps_estimate": 4.62
+    "NTDOY": {
+      "next_date": "Feb 04",
+      "eps_est": null,
+      "eps_actual": null,
+      "last_earnings_date": "",
+      "last_eps_reported": null,
+      "last_eps_estimate": null
     },
     "MU": {
       "next_date": "Mar 24",
@@ -31393,20 +31377,28 @@
       "last_eps_reported": 2.68,
       "last_eps_estimate": 2.48
     },
+    "NOC": {
+      "next_date": "Jan 26",
+      "eps_est": 7.97,
+      "eps_actual": 7.89,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 7.89,
+      "last_eps_estimate": 7.18
+    },
+    "NVO": {
+      "next_date": "Feb 03",
+      "eps_est": 4.91,
+      "eps_actual": 5.79,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 5.79,
+      "last_eps_estimate": 4.62
+    },
     "ORCL": {
       "next_date": "Mar 11",
       "eps_est": 2.07,
       "eps_actual": 2.04,
       "last_earnings_date": "Nov 26",
       "last_eps_reported": 2.04,
-      "last_eps_estimate": 1.89
-    },
-    "PG": {
-      "next_date": "Jan 22",
-      "eps_est": 1.81,
-      "eps_actual": 2.0,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.0,
       "last_eps_estimate": 1.89
     },
     "PANW": {
@@ -31416,6 +31408,14 @@
       "last_earnings_date": "Oct 26",
       "last_eps_reported": 1.05,
       "last_eps_estimate": 0.97
+    },
+    "PG": {
+      "next_date": "Jan 22",
+      "eps_est": 1.81,
+      "eps_actual": 2.0,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 2.0,
+      "last_eps_estimate": 1.89
     },
     "PLTR": {
       "next_date": "Feb 01",
@@ -31433,22 +31433,6 @@
       "last_eps_reported": -0.32,
       "last_eps_estimate": -0.42
     },
-    "RIVN": {
-      "next_date": "Feb 11",
-      "eps_est": -0.53,
-      "eps_actual": -0.63,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": -0.63,
-      "last_eps_estimate": -0.73
-    },
-    "SNDK": {
-      "next_date": "Feb 10",
-      "eps_est": 7.12,
-      "eps_actual": 6.19,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 6.19,
-      "last_eps_estimate": 5.8
-    },
     "RTX": {
       "next_date": "Jan 26",
       "eps_est": 1.83,
@@ -31456,6 +31440,14 @@
       "last_earnings_date": "Sep 26",
       "last_eps_reported": 2.26,
       "last_eps_estimate": 1.78
+    },
+    "RIVN": {
+      "next_date": "Feb 11",
+      "eps_est": -0.53,
+      "eps_actual": -0.63,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": -0.63,
+      "last_eps_estimate": -0.73
     },
     "STX": {
       "next_date": "Jan 26",
@@ -31465,6 +31457,14 @@
       "last_eps_reported": 7.68,
       "last_eps_estimate": 7.43
     },
+    "SNDK": {
+      "next_date": "Feb 10",
+      "eps_est": 7.12,
+      "eps_actual": 6.19,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 6.19,
+      "last_eps_estimate": 5.8
+    },
     "TGT": {
       "next_date": "Mar 03",
       "eps_est": 2.68,
@@ -31472,6 +31472,14 @@
       "last_earnings_date": "Oct 26",
       "last_eps_reported": 2.65,
       "last_eps_estimate": 2.08
+    },
+    "SVNDY": {
+      "next_date": "Jan 07",
+      "eps_est": null,
+      "eps_actual": null,
+      "last_earnings_date": "",
+      "last_eps_reported": null,
+      "last_eps_estimate": null
     },
     "TER": {
       "next_date": "Jan 27",
@@ -31481,8 +31489,8 @@
       "last_eps_reported": 2.29,
       "last_eps_estimate": 2.06
     },
-    "SVNDY": {
-      "next_date": "Jan 07",
+    "PPLT": {
+      "next_date": "",
       "eps_est": null,
       "eps_actual": null,
       "last_earnings_date": "",
@@ -31497,14 +31505,6 @@
       "last_eps_reported": 4.6,
       "last_eps_estimate": 4.52
     },
-    "TPL": {
-      "next_date": "Feb 17",
-      "eps_est": null,
-      "eps_actual": 2.42,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 2.42,
-      "last_eps_estimate": 2.33
-    },
     "UNH": {
       "next_date": "Jan 15",
       "eps_est": 2.4,
@@ -31514,14 +31514,6 @@
       "last_eps_estimate": 4.14
     },
     "SLV": {
-      "next_date": "",
-      "eps_est": null,
-      "eps_actual": null,
-      "last_earnings_date": "",
-      "last_eps_reported": null,
-      "last_eps_estimate": null
-    },
-    "PPLT": {
       "next_date": "",
       "eps_est": null,
       "eps_actual": null,
@@ -31545,6 +31537,14 @@
       "last_eps_reported": 2.82,
       "last_eps_estimate": 2.74
     },
+    "TPL": {
+      "next_date": "Feb 17",
+      "eps_est": null,
+      "eps_actual": 2.42,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 2.42,
+      "last_eps_estimate": 2.33
+    },
     "WDC": {
       "next_date": "Jan 28",
       "eps_est": 5.87,
@@ -31553,13 +31553,13 @@
       "last_eps_reported": 4.64,
       "last_eps_estimate": 4.1
     },
-    "XOM": {
-      "next_date": "Jan 29",
-      "eps_est": 3.93,
-      "eps_actual": 4.23,
-      "last_earnings_date": "Sep 26",
-      "last_eps_reported": 4.23,
-      "last_eps_estimate": 4.03
+    "WMT": {
+      "next_date": "Feb 18",
+      "eps_est": 0.78,
+      "eps_actual": 0.65,
+      "last_earnings_date": "Oct 26",
+      "last_eps_reported": 0.65,
+      "last_eps_estimate": 0.64
     },
     "WM": {
       "next_date": "Feb 03",
@@ -31569,86 +31569,86 @@
       "last_eps_reported": 2.15,
       "last_eps_estimate": 2.18
     },
-    "WMT": {
-      "next_date": "Feb 18",
-      "eps_est": 0.78,
-      "eps_actual": 0.65,
-      "last_earnings_date": "Oct 26",
-      "last_eps_reported": 0.65,
-      "last_eps_estimate": 0.64
+    "XOM": {
+      "next_date": "Jan 29",
+      "eps_est": 3.93,
+      "eps_actual": 4.23,
+      "last_earnings_date": "Sep 26",
+      "last_eps_reported": 4.23,
+      "last_eps_estimate": 4.03
     }
   },
   "news": {
+    "ALK": [],
+    "AB": [],
+    "AMZN": [],
+    "ARM": [],
+    "ASML": [],
+    "ASTS": [],
     "AAPL": [],
     "AMD": [],
-    "ARM": [],
-    "AMZN": [],
-    "ASTS": [],
-    "ASML": [],
-    "ALK": [],
-    "ANET": [],
     "APLD": [],
-    "AB": [],
-    "DASH": [],
-    "COIN": [],
-    "CIFR": [],
-    "AVGO": [],
+    "ANET": [],
     "COST": [],
+    "ENLT": [],
+    "DUOL": [],
     "BRK-B": [],
     "CRWD": [],
-    "ENLT": [],
-    "FIG": [],
+    "AVGO": [],
+    "CIFR": [],
+    "COIN": [],
+    "DASH": [],
     "DIS": [],
-    "DUOL": [],
-    "GD": [],
-    "HD": [],
-    "IBM": [],
     "GLD": [],
+    "IBM": [],
+    "FIG": [],
+    "GD": [],
     "GOOG": [],
-    "HNST": [],
-    "ION": [],
     "INTC": [],
-    "IREN": [],
+    "HNST": [],
+    "HD": [],
     "JNJ": [],
+    "LMT": [],
     "IONQ": [],
+    "IREN": [],
+    "ION": [],
+    "LLY": [],
     "LRCX": [],
     "MCD": [],
-    "LLY": [],
-    "LMT": [],
     "MAR": [],
-    "MELI": [],
-    "MSFT": [],
-    "META": [],
     "MRNA": [],
+    "MELI": [],
+    "META": [],
     "NFLX": [],
     "MSTR": [],
     "MU": [],
-    "NOC": [],
+    "MSFT": [],
     "NVO": [],
-    "NTDOY": [],
+    "PG": [],
     "NVDA": [],
+    "NOC": [],
     "PANW": [],
+    "PLTR": [],
     "ORCL": [],
+    "NTDOY": [],
+    "RBLX": [],
     "RIVN": [],
     "RTX": [],
-    "RBLX": [],
-    "PLTR": [],
-    "PG": [],
     "PPLT": [],
-    "SNDK": [],
     "SLV": [],
-    "STX": [],
-    "UNH": [],
-    "WDAY": [],
-    "WDC": [],
-    "TER": [],
     "SVNDY": [],
-    "TPL": [],
+    "SNDK": [],
     "TSM": [],
+    "STX": [],
     "TGT": [],
+    "TER": [],
+    "TPL": [],
     "TYGO": [],
-    "XOM": [],
+    "WDC": [],
+    "WDAY": [],
+    "UNH": [],
     "WM": [],
-    "WMT": []
+    "WMT": [],
+    "XOM": []
   }
 }
